@@ -1,0 +1,10 @@
+Desenvolvimento Web 2 - PHP e PDO
+1. Copie a pasta trabalho_php para C:\xampp\htdocs.
+2. Inicie Apache e MySQL no XAMPP.
+3. Abra http://localhost/phpmyadmin e importe banco.sql uma vez.
+4. Abra http://localhost/trabalho_php/cadastro.php e cadastre um usuário de teste.
+5. Acesse login.php e informe o nome e e-mail cadastrados.
+6. Acesse pagina.php para ver o nome salvo na sessão.
+7. Acesse mostra.php para ver nomes e idades do exemplo.
+O login por nome e e-mail segue o exercício e não é adequado para um site real.
+A senha é armazenada como hash. Configuração local: root sem senha.
